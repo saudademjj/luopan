@@ -2,9 +2,9 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Version](https://img.shields.io/github/v/tag/saudademjj/luopan?label=version)](https://github.com/saudademjj/luopan)
-[![Docs](https://img.shields.io/badge/docs-online-8A2BE2)](https://saudade.me/luopan/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0F172A?style=flat-square)](LICENSE)
+[![Version](https://img.shields.io/github/v/tag/saudademjj/luopan?label=version&style=flat-square)](https://github.com/saudademjj/luopan)
+[![Docs](https://img.shields.io/badge/docs-online-8A2BE2?style=flat-square)](https://saudade.me/luopan/)
 
 A travel itinerary planning skill. Nothing gets scheduled until budget and scope are confirmed. Factual data carries its source and query date, and a self-check runs before delivery.
 
@@ -38,9 +38,9 @@ Copy the whole `skills/travel-planner` directory into your skills directory.
 
 Describe your trip in plain language and the skill triggers automatically:
 
-> "帮我规划去苏州 5 天,带爸妈"
-> "北京 7 天 6 晚,情侣,预算中等"
-> "伊犁自驾 9 天,5 人,从乌鲁木齐出发"
+> "Plan a 5-day trip to Suzhou with my parents"
+> "7 days, 6 nights in Beijing for a couple, moderate budget"
+> "9-day self-drive loop in Ili for 5 people starting from Urumqi"
 
 The first step is requirement gathering (budget is mandatory). Research and scheduling start only after confirmation. Explicit invocation also works.
 

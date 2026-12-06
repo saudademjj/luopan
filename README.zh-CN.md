@@ -2,9 +2,9 @@
 
 [English](README.md) · **简体中文**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Version](https://img.shields.io/github/v/tag/saudademjj/luopan?label=version)](https://github.com/saudademjj/luopan)
-[![Docs](https://img.shields.io/badge/docs-online-8A2BE2)](https://saudade.me/luopan/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0F172A?style=flat-square)](LICENSE)
+[![Version](https://img.shields.io/github/v/tag/saudademjj/luopan?label=version&style=flat-square)](https://github.com/saudademjj/luopan)
+[![Docs](https://img.shields.io/badge/docs-online-8A2BE2?style=flat-square)](https://saudade.me/luopan/)
 
 一款旅游行程规划 skill。排程前先问清预算和范围，事实数据带来源和查询日期，交付前逐条自检。
 
