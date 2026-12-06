@@ -1,4 +1,6 @@
-# luopan(罗盘)
+# luopan (罗盘)
+
+**English** · [简体中文](README.zh-CN.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Version](https://img.shields.io/github/v/tag/saudademjj/luopan?label=version)](https://github.com/saudademjj/luopan)
@@ -53,10 +55,6 @@ Prices, opening hours and travel policies in itineraries carry their query date,
 ## Example output
 
 - [10-day Xinjiang self-drive loop (including the north section of the Duku Highway)](examples/ili-10day-itinerary.md), with the rule self-check table and data source index
-
-## Languages
-
-- [中文 README](README.zh-CN.md)
 
 ## License
 
