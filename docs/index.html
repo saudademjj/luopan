@@ -950,7 +950,7 @@
     <div class="sec-head left reveal">
       <span class="sec-eyebrow">安装</span>
       <h2 id="h-install">安装就两条命令</h2>
-      <p class="lead">支持插件系统的客户端,终端里跑两条命令:先注册,再安装。</p>
+      <p class="lead">终端里跑两条命令:先注册,再安装。</p>
     </div>
 
     <div class="term reveal">
@@ -962,8 +962,8 @@
       <div class="term-body">
         <div class="t-row">
           <span class="ps1">$</span>
-          <span class="cmd">plugin marketplace add <span class="hl">saudademjj/luopan</span></span>
-          <button class="copy-btn" data-copy="plugin marketplace add saudademjj/luopan" aria-label="复制命令: plugin marketplace add saudademjj/luopan">
+          <span class="cmd">claude plugin marketplace add <span class="hl">saudademjj/luopan</span></span>
+          <button class="copy-btn" data-copy="claude plugin marketplace add saudademjj/luopan" aria-label="复制命令: claude plugin marketplace add saudademjj/luopan">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
             <span>复制</span>
           </button>
@@ -971,8 +971,8 @@
         <div class="t-out"><span class="ok-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 12 10 18 20 6"/></svg></span><span class="ok">已注册插件源</span> <span class="dim">saudademjj/luopan</span></div>
         <div class="t-row">
           <span class="ps1">$</span>
-          <span class="cmd">plugin install <span class="hl">travel-planner</span><span class="cursor" aria-hidden="true"></span></span>
-          <button class="copy-btn" data-copy="plugin install travel-planner" aria-label="复制命令: plugin install travel-planner">
+          <span class="cmd">claude plugin install <span class="hl">travel-planner@luopan</span><span class="cursor" aria-hidden="true"></span></span>
+          <button class="copy-btn" data-copy="claude plugin install travel-planner@luopan" aria-label="复制命令: claude plugin install travel-planner@luopan">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
             <span>复制</span>
           </button>
@@ -983,7 +983,7 @@
 
     <div class="term-note reveal">
       <svg class="note-ico" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
-      <span>本地调试用本地路径:<code>plugin marketplace add /path/to/luopan</code>。也可以把 <code>skills/travel-planner</code> 手动复制到你的 skills 目录。</span>
+      <span>本地调试用本地路径:<code>claude plugin marketplace add /path/to/luopan</code>。已经在会话里的话,把开头的 <code>claude plugin</code> 换成 <code>/plugin</code>。也可以把 <code>skills/travel-planner</code> 手动复制到你的 skills 目录。</span>
     </div>
   </div>
 </section>

@@ -21,14 +21,16 @@
 
 ### 方式一：插件安装
 
-在支持插件系统的客户端终端里执行两步：
+在终端里执行两步：
 
 ```bash
-plugin marketplace add saudademjj/luopan
-plugin install travel-planner
+claude plugin marketplace add saudademjj/luopan
+claude plugin install travel-planner@luopan
 ```
 
-本地调试可以用本地路径：`plugin marketplace add /path/to/luopan`，然后 `plugin install travel-planner`。
+如果已经在会话里，改用 `/plugin marketplace add saudademjj/luopan`，然后 `/plugin install travel-planner@luopan`。
+
+本地调试可以用本地路径：`claude plugin marketplace add /path/to/luopan`，然后 `claude plugin install travel-planner@luopan`。
 
 ### 方式二：手动复制
 
