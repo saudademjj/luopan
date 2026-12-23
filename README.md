@@ -21,14 +21,16 @@ A travel itinerary planning skill. Nothing gets scheduled until budget and scope
 
 ### Option 1: plugin marketplace
 
-In a plugin-capable client terminal, run two commands:
+In a terminal, run two commands:
 
 ```bash
-plugin marketplace add saudademjj/luopan
-plugin install travel-planner
+claude plugin marketplace add saudademjj/luopan
+claude plugin install travel-planner@luopan
 ```
 
-For local development, use a local path: `plugin marketplace add /path/to/luopan`, then `plugin install travel-planner`.
+Inside a running session, use `/plugin marketplace add saudademjj/luopan`, then `/plugin install travel-planner@luopan`.
+
+For local development, use a local path: `claude plugin marketplace add /path/to/luopan`, then `claude plugin install travel-planner@luopan`.
 
 ### Option 2: manual copy
 
